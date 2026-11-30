@@ -1926,8 +1926,8 @@
         "training",
         "event-operations"
       ],
-      "wordCount": 5738,
-      "contentSha256": "faf2d43937b96dc53e880d54a6e497cf1a5e11b890c54d6971a78c8b9c864e9f"
+      "wordCount": 5763,
+      "contentSha256": "2db437815d227f80745d9bb198d701e8bf062b7751acf41269009af56753c83b"
     },
     {
       "id": "background:event-operations-lead",
@@ -2270,7 +2270,7 @@
       "section": "construction",
       "path": "construction/PUB-0126-watermark-framing-layout-and-leadership.md",
       "legacyPaths": [],
-      "summary": "Daniel Powell describes taking on greater communication responsibilities during steel-stud framing at Watermark facilities in Connecticut. The work included laying out progressive-radius walls by transferring a scaled drawing grid into field points, refining the curve, and installing decorative fiberglass columns and suspended inverted domes. His blueprint-reading and installation experience supported an informal role representing the framing company.",
+      "summary": "On the Watermark projects in Connecticut, Daniel Powell worked on a framing and finishes subcontracting team. He stepped in as the company’s point of contact when unresolved discrepancies in the architectural set strained communication. The account also explains how he transferred a scaled grid to lay out changing-radius walls and installed decorative fiberglass features.",
       "tags": [
         "steel-stud-framing",
         "progressive-radius-layout",
@@ -2278,8 +2278,8 @@
         "fiberglass-architectural-features",
         "field-coordination"
       ],
-      "wordCount": 691,
-      "contentSha256": "b1ad68eee8a15d337dce932e4927775a2d38fb7457abf10835cb29e5951aff11"
+      "wordCount": 566,
+      "contentSha256": "46a4d18f74e1c9940420274ba7f58d1dc53529f225392f5e1a9170e95f9fbd0f"
     },
     {
       "id": "PUB-0127",

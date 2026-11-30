@@ -263,6 +263,7 @@ Evidence: PUB-0010, PUB-0017, and PUB-0012 in the [public project index](../INDE
 ### Project leadership, communication, and occupied-site logistics
 
 - Serve as the primary on-site contact for assigned construction projects.
+- [Watermark field coordination](../construction/PUB-0126-watermark-framing-layout-and-leadership.md#field-coordination-and-leadership): Stepped in as the subcontracting team’s primary contact and turned discrepancies between the architectural set and site conditions into clear next steps.
 - Coordinate work among subcontractors, internal staff, clients, designers, and architects.
 - Maintain stakeholder directories and project documentation.
 - Update live project schedules and task records.

@@ -496,7 +496,7 @@ Daniel Powell contributes volunteer technical advice to Ventfort Hall's Building
 
 ### PUB-0126 — [Stepping Into Greater Responsibility on the Watermark Projects](construction/PUB-0126-watermark-framing-layout-and-leadership.md)
 
-Daniel Powell describes taking on greater communication responsibilities during steel-stud framing at Watermark facilities in Connecticut. The work included laying out progressive-radius walls by transferring a scaled drawing grid into field points, refining the curve, and installing decorative fiberglass columns and suspended inverted domes. His blueprint-reading and installation experience supported an informal role representing the framing company.
+On the Watermark projects in Connecticut, Daniel Powell worked on a framing and finishes subcontracting team. He stepped in as the company’s point of contact when unresolved discrepancies in the architectural set strained communication. The account also explains how he transferred a scaled grid to lay out changing-radius walls and installed decorative fiberglass features.
 
 ### PUB-0127 — [A Two-Hour Construction Application: Concrete Quantities and Visualization Built from a Phone](construction/PUB-0127-concrete-calculator-and-visualization.md)
 

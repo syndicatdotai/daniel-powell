@@ -2,17 +2,13 @@
 
 One of the formative periods in my construction career came while working on commercial remodeling projects at the Watermark facilities in Connecticut: The Watermark at 3030 Park in Bridgeport and The Watermark at East Hill in Southbury.
 
-I was working as a subcontractor for a company handling the Division 9 scope. My responsibility was on the steel-stud framing crew. I was still a younger carpenter, but I already had practical field experience and the ability to read blueprints that I had developed through my work at Vinyl Tech.
+I was working as a subcontractor for a company handling the Division 9 scope. My responsibility was on the steel-stud framing crew. I was still a younger carpenter, but I already had practical field experience and the ability to read blueprints that I had developed through my architectural drafting training at Vinal Technical High School.
 
-## Taking on the communication
+## Field Coordination and Leadership
 
-During the framing work in Bridgeport, I saw an opportunity to improve communication between our framing crew and the general contractor’s leadership. I could follow the drawings, understand the assembly methods, and discuss practical options when an issue came up in the field.
+Around 2010, I was part of the subcontracting team handling framing and Division 9 finishes on the lower level of the Watermark project. When communication with the project’s management team broke down over discrepancies in the architectural set, I stepped in as our company’s main point of contact. After a few days, leadership formally asked me to continue in that role.
 
-I began stepping into those conversations. I could speak with confidence about how we were assembling the work, what the schedule required, and what options we had for resolving an on-site problem.
-
-Our internal leadership recognized that I could help improve the communication and allowed me to take more of the lead in speaking with the appropriate stakeholders. It was an informal increase in responsibility rather than a change in my title.
-
-I remained part of the framing crew while increasingly representing the company in discussions with the general contractor. That gave me an early introduction to communicating with people at higher levels in the organizations we worked for.
+I was early in my career, and raising concerns about the architectural set took tact. I drew on my architectural training to explain what the set missed about existing site conditions, how that affected the layout of the new walls, and what needed to be clarified before we could build them. Grounding the discussion in field conditions helped rebuild trust, get meetings back on track, and give both teams clear next steps.
 
 ## Laying out walls with a changing radius
 
@@ -34,14 +30,8 @@ These projects also gave me my first experience installing decorative radial fib
 
 Those installations expanded the specialty-interior work I had performed beyond steel-stud framing and drywall. They added experience with formed architectural components and suspended decorative features.
 
-## Growing into a representative role
-
-My ability to read the prints mattered because I could participate directly in technical discussions. My hands-on experience mattered because I understood what the decisions meant for the people building the work.
-
-The progressive-radius layout was a concrete example of that combination: interpreting the drawings, recognizing why a conventional center-point layout would not work in the available space, and using a practical method to establish the intended curve.
-
-That responsibility carried through the projects we worked on for the management company at the Watermark facilities in Connecticut. It became one of my early experiences of earning trust beyond my immediate installation work and being accepted as someone who could represent the company in conversations about assemblies, scheduling, and field solutions.
-
 ## Related capabilities
+
+The [project leadership and communication section](../background/career.md#project-leadership-communication-and-occupied-site-logistics) connects this work to my broader construction coordination experience.
 
 The [drywall, specialty interiors, and finishes inventory](https://github.com/syndicatdotai/daniel-powell/blob/main/background/career.md#drywall-specialty-interiors-and-finishes) places this work within my broader construction experience.
