@@ -563,6 +563,7 @@ Light hands-on experience includes:
 - Coordinate nonprofit event logistics and supplies.
 - Establish repeatable event procedures and train helpers.
 - Manage teams supporting event execution.
+- [Event Operations Lead](event-operations-lead.md): A firsthand account of directing volunteers, coordinating vendors and food service, and managing guest expectations.
 
 ### Cryptocurrency research and online communities
 

@@ -7,6 +7,7 @@ Personal history, career, education, credentials, and field accounts.
 - [PUB-0012 — A Memorable Notary Appointment and Situational Awareness](PUB-0012-notary-appointment.md)
 - [PUB-0083 — From Hand Drafting to AutoCAD and AI](PUB-0083-drafting-from-handwork-to-ai.md)
 - [Daniel Powell](career.md)
+- [Event Operations Lead](event-operations-lead.md)
 - [Education, Licenses, and Professional Training](education-and-credentials.md)
 - [Moving a Skunk Away From a Crowded Shoreline Park](moving-a-skunk-away-from-a-crowded-shoreline-park.md)
 - [From a Personal Bed Bug Problem to Running a Commercial Service Business](bed-bug-service-business.md)

@@ -588,7 +588,11 @@ Daniel Powell connects his early training in hand drafting and AutoCAD with his 
 
 ### background:career — [Daniel Powell](background/career.md)
 
-Daniel Powell’s career inventory connects construction, drafting, project management, software development, automation, research, and creative work. It details personally performed trade work, coordination responsibilities, applications, field documentation, business operations, and training. Linked project accounts provide deeper context for the techniques, industries, deliverables, and capabilities described across his professional history.
+Daniel Powell’s career inventory connects construction, drafting, project management, software development, automation, research, and creative work. It details personally performed trade work, coordination responsibilities, applications, field documentation, business operations, volunteer event leadership, and training. Linked project accounts provide deeper context for the techniques, industries, deliverables, and capabilities described across his professional history.
+
+### background:event-operations-lead — [Event Operations Lead](background/event-operations-lead.md)
+
+Daniel Powell stepped in to organize food service and event logistics for a Middletown, Connecticut nonprofit, then was formally put in charge. Over about three years as a volunteer, he directed teams of 10 to 15 for events with 150 to 200 guests, coordinating vendors, setup, and service while handling internal matters privately.
 
 ### background:education-and-credentials — [Education, Licenses, and Professional Training](background/education-and-credentials.md)
 
