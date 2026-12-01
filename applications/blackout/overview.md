@@ -194,3 +194,5 @@ The implementation used separate modules for gameplay systems, entity definition
 This article is a retrospective on the development work, based on the retained source, GitHub repository, commit history, and project notes. The records reviewed do not establish a commercial release.
 
 The public Vercel deployment was checked on November 26, 2026. The mode and sector selection screen loaded, Sector Echo opened in solo mode, and a sensor ping updated the action count, battery status, and command log. The screenshots above were captured from that deployment. Two-device multiplayer, performance under load, and reconnect behavior were not retested in this check.
+
+[Related essay: Systems-Level Thinking Through Game Design](../../background/PUB-0152-systems-level-thinking-through-game-design.md)

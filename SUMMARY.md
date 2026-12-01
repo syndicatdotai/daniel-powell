@@ -642,6 +642,10 @@ Daniel Powell traces how the asymmetry of small-drone incidents drew him into co
 
 Daniel Powell uses wildlife control and counter-drone research to explain asymmetric downside, then turns to railing shop drawings, Obsidian field notes, and AI delegation for examples of asymmetric upside. He distinguishes reusable work that saves time each time it recurs from automations that never earn back the time they take to develop and maintain.
 
+### PUB-0152 — [Systems-Level Thinking Through Game Design](background/PUB-0152-systems-level-thinking-through-game-design.md)
+
+Daniel Powell traces his interest in systems-level thinking from learning HTML and JavaScript around 2005 to building video game prototypes. He describes how conditional logic, reusable functions, abstraction, and shared state inform his design decisions, and how the same attention to dependencies and repeated decisions shapes process improvement in his own business.
+
 ## AI Experiments
 
 Experiments in AI roles, automation, and evaluation, with their methods, outputs, and development status.

@@ -216,6 +216,7 @@ Personal history, career, education, credentials, and field accounts.
 | Background | [Responding to a Rabid Coyote on a Connecticut Farm](background/responding-to-a-dangerous-wildlife-incident.md) |
 | Background | [About Daniel Powell](ABOUT.md) |
 | PUB-0121 | [My Trading Experience: From Robinhood to On-Chain Markets](background/PUB-0121-trading-experience-robinhood-to-on-chain.md) |
+| PUB-0152 | [Systems-Level Thinking Through Game Design](background/PUB-0152-systems-level-thinking-through-game-design.md) |
 
 ## AI Experiments
 

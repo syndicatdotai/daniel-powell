@@ -1779,8 +1779,8 @@
         "application-development",
         "software-design"
       ],
-      "wordCount": 2172,
-      "contentSha256": "b2f3cb1450b27fcbb8b7fa2631e08ee7762b7cfc608c6e762e455c741d9042c0",
+      "wordCount": 2179,
+      "contentSha256": "62c60d2ad927d18301573b2bd4f02d38343b45d04242e86fa71acb4e7a6443f6",
       "role": "Game developer",
       "displayOrder": 8
     },
@@ -2799,6 +2799,23 @@
       ],
       "wordCount": 209,
       "contentSha256": "a063475daef1f5b9c4d054ab035a9613a3e707eec3fde13456505814ebadc943"
+    },
+    {
+      "id": "PUB-0152",
+      "title": "Systems-Level Thinking Through Game Design",
+      "section": "background",
+      "path": "background/PUB-0152-systems-level-thinking-through-game-design.md",
+      "legacyPaths": [],
+      "summary": "Daniel Powell traces his interest in systems-level thinking from learning HTML and JavaScript around 2005 to building video game prototypes. He describes how conditional logic, reusable functions, abstraction, and shared state inform his design decisions, and how the same attention to dependencies and repeated decisions shapes process improvement in his own business.",
+      "tags": [
+        "systems-thinking",
+        "game-design",
+        "javascript",
+        "software-prototyping",
+        "process-improvement"
+      ],
+      "wordCount": 272,
+      "contentSha256": "bc85460ab781dac0dbae96f535fec5655e2022cb5e55e21cdd640d0ec17d1ce0"
     }
   ],
   "summaryVersion": 1
