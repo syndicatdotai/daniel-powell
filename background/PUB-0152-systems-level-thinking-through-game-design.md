@@ -8,4 +8,12 @@ A small prototype gives me end-to-end ownership of those decisions. I can define
 
 I bring the same approach to process improvement in my business. When I change one of my workflows, I look at what depends on it, where I’m making the same decision more than once, and whether the change will make the business easier for me to run.
 
-[Related project: Building Blackout](../applications/blackout/overview.md#synchronizing-the-two-views)
+## Related work
+
+[Building Blackout: A Cooperative Game with Two Different Views](../applications/blackout/overview.md#synchronizing-the-two-views)
+
+[Developing Exfiltrate: Remote Drones, Salvage, and Interacting Station Systems](../applications/exfiltrate/overview.md)
+
+[SplitShooter: Learning to Program by Changing the Game](../applications/splitshooter/overview.md)
+
+[My Technical Stack: From Early Web Development to AI-Assisted Systems](../background/technical-stack.md)
