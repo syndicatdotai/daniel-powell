@@ -326,6 +326,10 @@ Daniel Powell developed an AI-assisted automation that prepares Connecticut DEEP
 
 Daniel Powell uses prompts to initiate Obsidian record updates through Codex. Reusable intake instructions separate mixed work and personal information, resolve existing records, and route details to jobs, organizations, tasks, schedules, knowledge notes, and daily entries. Markdown, JSON, Python helpers, and connected workflows support the system, including personal events, health and wellness notes, and occasional food tracking.
 
+### PUB-0150 — [Mapping an Entire Category Across Connecticut](automations/PUB-0150-mapping-an-entire-category-across-connecticut.md)
+
+Daniel Powell designed an AI-assisted research workflow to map an organization category across Connecticut’s 169 municipalities. He assigned research in parallel, set evidence standards, and reviewed findings as the work progressed. The working register contains more than 2,600 institutions and gives him a basis for choosing where to direct the next round of research.
+
 ## Applications
 
 Software applications and their development.

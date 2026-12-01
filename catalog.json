@@ -2764,6 +2764,23 @@
       ],
       "wordCount": 805,
       "contentSha256": "6757a3961eb0fb9e776ecab15716882dbeb85411d8dbd07b3f7f56bdc931236f"
+    },
+    {
+      "id": "PUB-0150",
+      "title": "Mapping an Entire Category Across Connecticut",
+      "section": "automations",
+      "path": "automations/PUB-0150-mapping-an-entire-category-across-connecticut.md",
+      "legacyPaths": [],
+      "summary": "Daniel Powell designed an AI-assisted research workflow to map an organization category across Connecticut’s 169 municipalities. He assigned research in parallel, set evidence standards, and reviewed findings as the work progressed. The working register contains more than 2,600 institutions and gives him a basis for choosing where to direct the next round of research.",
+      "tags": [
+        "agent-delegation",
+        "ai-assisted-research",
+        "statewide-coverage",
+        "source-verification",
+        "directory-research"
+      ],
+      "wordCount": 197,
+      "contentSha256": "dfb3fd7af2d0a2e3c584ce873337d5a9ae48e79190ee51953a8edf5dff5c3664"
     }
   ],
   "summaryVersion": 1

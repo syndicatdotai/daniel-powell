@@ -8,6 +8,8 @@ Concrete, repeatable automations: their inputs, outputs, implementation, iterati
 
 - [PUB-0142 — Prompt-Driven Obsidian Automation for Work and Personal Records](PUB-0142-obsidian-prompt-driven-record-automation.md)
 
+- [PUB-0150 - Mapping an Entire Category Across Connecticut](PUB-0150-mapping-an-entire-category-across-connecticut.md)
+
 ## Related Automation Records
 
 These existing articles retain their current locations and identifiers:
