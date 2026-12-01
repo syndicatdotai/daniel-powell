@@ -552,7 +552,7 @@ Physical designs, prototypes, and experiments.
 
 ### PUB-0016 — [Operator-Led 3D-Printed Tool for Licensed Wildlife Control](design-and-prototyping/PUB-0016-wildlife-control-tool.md)
 
-Daniel Powell developed and tested a custom 3D-printed tool for a narrow requirement in his licensed wildlife-control work. The project combined field experience, physical prototyping, and controlled professional use. It illustrates how an operator translated a recurring practical problem into a purpose-built physical design.
+Daniel Powell turned a problem he encountered as a licensed wildlife control operator into a CAD and 3D-printing project. He separated federal classification, local discharge ordinances and state professional requirements before prototyping. In roughly twenty-five rounds of testing, he evaluated flight consistency, weight and durability separately, revising the design when a change improved one measure but not another.
 
 ### PUB-0087 — [Turning AutoCAD Linework into a Browser Game](design-and-prototyping/PUB-0087-cad-linework-browser-game.md)
 

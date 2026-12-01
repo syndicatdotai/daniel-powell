@@ -271,14 +271,17 @@
       "legacyPaths": [
         "projects/PUB-0016-operator-led-3d-printed-tool-for-licensed-wildlife-control/README.md"
       ],
-      "summary": "Daniel Powell developed and tested a custom 3D-printed tool for a narrow requirement in his licensed wildlife-control work. The project combined field experience, physical prototyping, and controlled professional use. It illustrates how an operator translated a recurring practical problem into a purpose-built physical design.",
+      "summary": "Daniel Powell turned a problem he encountered as a licensed wildlife control operator into a CAD and 3D-printing project. He separated federal classification, local discharge ordinances and state professional requirements before prototyping. In roughly twenty-five rounds of testing, he evaluated flight consistency, weight and durability separately, revising the design when a change improved one measure but not another.",
       "tags": [
         "wildlife-control",
-        "field-documentation",
-        "prototyping"
+        "regulatory-research",
+        "cad-modeling",
+        "3d-printing",
+        "physical-prototyping",
+        "controlled-testing"
       ],
-      "wordCount": 1386,
-      "contentSha256": "a2ca013b7df9640c8f43852cafd06e2b60dc863e24448e579c3ed415ddfcf4d2"
+      "wordCount": 836,
+      "contentSha256": "d28277338c6211c191ed615d6839c353931d6fb625071bab752b894dbd2554fb"
     },
     {
       "id": "PUB-0017",

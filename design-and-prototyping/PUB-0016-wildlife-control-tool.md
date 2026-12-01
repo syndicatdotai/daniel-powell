@@ -20,122 +20,29 @@ The design files, specifications, internal construction, test parameters, and op
 
 #AdditiveManufacturing #3DPrinting #ProductDevelopment #FieldEngineering #WildlifeControl
 
-## Overview
+## From a field call to a design problem
 
-Around 2014, Daniel Powell developed a custom 3D-printed dart for a paintball platform while working as a licensed Nuisance Wildlife Control Operator in Connecticut. The project addressed a narrow field requirement encountered during professional wildlife-removal work inside occupied buildings.
+Around 2014, I was called to a Connecticut home for a wildlife incident and arrived around the same time as the police. I saw officers discharge a service handgun inside the house. What stuck with me was that we were looking at the same problem from different positions. I was a licensed wildlife control operator. I couldn’t assume that what the officers did was an option for me.
 
-Daniel states that the prototype was developed and used within the rules governing his licensed professional work. This record is a historical account of the design and manufacturing process, not an operating guide.
+A loose skunk or raccoon can damage furniture, tear up carpet, and be difficult to handle once it’s cornered. A service handgun is designed for a different job. In an occupied home, I had to consider what could happen if a shot missed or struck something beyond the animal. That’s why lower kinetic energy mattered to me as a design goal. It was one factor in evaluating risk, not a guarantee of safety.
 
-This public record focuses on Daniel's design, additive-manufacturing, and iterative-testing process. It intentionally excludes the technical information needed to reproduce or operate the device.
+## Research before design
 
-| Record field | Public information |
-|---|---|
-| Public record ID | PUB-0016 |
-| Approximate period | Circa 2014 |
-| General location | Connecticut |
-| Professional context | Licensed nuisance wildlife control |
-| Project category | CAD, additive manufacturing, and physical prototyping |
-| Completion state | Manufactured and tested prototype; field use confirmed by Daniel's direct account |
-| Public safety boundary | No design files, specifications, internal construction, performance data, or operating instructions published |
+I started by looking at how federal law distinguishes compressed-air equipment from firearms that use explosive propulsion. Then I looked separately at local discharge ordinances and Connecticut’s requirements for licensed wildlife control operators. A device could fall into a different category under federal law and still be restricted locally. I needed to understand what each set of rules covered before I could decide which ideas were worth pursuing.
 
-## Role
+## What I learned in testing
 
-Daniel served as the field operator, problem owner, designer, prototype manufacturer, and tester. That combination was important because the person developing the tool already understood the professional setting in which it would be used.
+I modeled a prototype in CAD and made early versions on a 3D printer. Aerodynamics was new to me, and this was before I could ask a tool like ChatGPT to work through it with me. The first few versions flew erratically, and some didn’t hold up to a single trial. I wore eye protection, tested in a controlled setting, and went through roughly twenty-five rounds of printing and testing.
 
-There was no separate handoff from an operator to a product designer and then to a manufacturer. Field observations could be translated directly into design requirements, evaluated in a physical prototype, and carried into the next revision.
+The prototype combined 3D-printed plastic with a separate metal component. I tested ABS and PLA for the printed portion. For the metal component, I went through several steel alloys before comparing them with titanium. Those were two separate lines of testing. I evaluated how much each version weighed, how consistently it flew, and how well it held up. A new version could do better on one and still fall short on another. CAD and 3D printing let me make a change and see what happened instead of guessing.
 
-## Operating Context
+## What I took from the project
 
-Daniel developed the prototype for a narrow use encountered during licensed nuisance wildlife control work inside occupied buildings. He directly confirms that the tool was manufactured, tested, revised, and used within that professional context.
+This was a tool for a narrow problem I’d encountered in the field, not a product I was trying to bring to market. Looking back, the most useful part was learning to separate the questions. The incident showed me why the setting mattered. The regulatory research helped me understand what I could consider. And the testing showed me where my experience with familiar materials carried over and where it didn’t.
 
-## Scope Of Work
+## Evidence and limitations
 
-The development effort included:
-
-- Translating a field requirement into a physical design problem.
-- Modeling a custom dart form in CAD.
-- Preparing the model for additive manufacturing.
-- Producing physical iterations through 3D printing.
-- Inspecting printed parts for manufacturing quality and consistency.
-- Evaluating interface, fit, handling, and repeatability under controlled conditions.
-- Revising the model in response to test observations.
-- Confirming that the prototype remained specific to its intended professional application.
-- Preserving design documentation for later reference.
-
-## Key Actions
-
-- Defined the operating problem from direct field experience.
-- Converted practical constraints into a model that could be manufactured additively.
-- Printed and inspected multiple development iterations.
-- Used controlled testing to identify design changes.
-- Refined the prototype based on observed behavior rather than treating the first print as a finished tool.
-- Evaluated the complete operator-and-equipment interface, not only whether the object could be printed.
-- Retained the surviving design record after the active development period.
-- Limited the public account to process and professional context rather than reproduction details.
-
-## Important Features
-
-The important feature of the project was not a single geometric detail. It was the integration of several kinds of knowledge:
-
-- Familiarity with the field environment.
-- Understanding of the operator's practical requirements.
-- CAD modeling suitable for physical production.
-- Awareness of additive-manufacturing constraints.
-- Inspection of real printed parts rather than reliance on the digital model alone.
-- Iterative testing and revision.
-- Judgment about where a specialized tool was and was not appropriate.
-- Recognition that sensitive design details should remain private.
-
-## Manufacturing And Test Approach
-
-Daniel describes the development process as iterative rather than linear. A model was created, converted into a physical print, inspected, evaluated, and revised. Each cycle provided information that could not be obtained from the computer model alone.
-
-The tests addressed general fit, consistency, handling, and repeatability. They were intended to determine whether the manufactured part behaved predictably within the existing equipment and professional workflow. No test parameters, performance values, construction details, or operational procedures are included in this record.
-
-This boundary is deliberate. The project can be documented as an example of additive manufacturing and operator-led design without publishing information that would facilitate reproduction of a potentially harmful device.
-
-## Constraints And Decisions
-
-The operating environment placed a high value on predictability, controlled use, and professional judgment. A successful print was not automatically a successful field tool. The prototype also had to be evaluated as part of a larger system involving existing equipment, the operator, the physical setting, and the requirements governing the work.
-
-Another important decision concerns publication. The surviving private render contains exact geometry and internal construction information. It has not been included in the public repository. Design files, specifications, materials, printer settings, testing parameters, performance data, and operating instructions are also withheld.
-
-No client names, addresses, properties, animals, job records, license identifiers, or incident details are published.
-
-## Deliverables
-
-The private project produced a CAD design, physical 3D-printed iterations, a tested prototype, and archived visual documentation. According to Daniel's direct account, the completed prototype was used within the licensed professional context for which it was developed.
-
-The public deliverable is this non-operational project record. It documents the reasoning, development cycle, professional context, and publication boundaries without providing a build guide.
-
-## Outcome
-
-The project produced a purpose-built tool from a field requirement through a complete design-and-test loop. It demonstrated how one operator's direct knowledge can connect problem definition, CAD, manufacturing, testing, revision, and field use without a separate knowledge-transfer process.
-
-For Daniel, the lasting value of the project is broader than the individual prototype. It is an early example of a pattern that continues across his work: understand the real operating problem, develop a practical solution, test it against the conditions that matter, and preserve enough documentation to explain the result later.
-
-## Tools And Methods
-
-- CAD modeling
-- Additive manufacturing
-- 3D-printed physical prototypes
-- Visual inspection
-- Controlled fit and function evaluation
-- Iterative revision
-- Field-informed requirements
-- Operator-led product development
-- Private archival documentation
-- Human judgment and compliance review
-
-## Evidence And Limitations
-
-This record combines Daniel's direct 2026 recollection with a surviving private design note and dimensional render preserved in 2020. Daniel dates the original development and field use to approximately 2014. The archived material independently supports the existence of the modeled concept, while Daniel's direct account supplies the manufacturing, testing, revision, and field-use history.
-
-No contemporaneous manufacturing log, testing report, field record, or photograph of the physical prototype was located during this review. The completion and field-use claims are therefore presented as Daniel's direct account rather than as conclusions independently established by the archived render.
-
-This project record is historical documentation of work Daniel states was completed within his licensed professional role. It is not legal advice, product certification, a recommendation, or an operating guide.
-
-The underlying design image and files remain private because they contain dimensional and construction information. The public record deliberately omits every detail required to reproduce, test, or operate the prototype.
+This is my recollection of development and testing around 2014. The round count is approximate, and the available historical materials do not include a contemporaneous test log. The public record covers the reasoning and development process; it does not include design files, specifications, test parameters, or operating instructions. It is not a finding of legality for any particular use.
 
 ## Public References
 
