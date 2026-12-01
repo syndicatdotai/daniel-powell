@@ -205,6 +205,7 @@ Personal history, career, education, credentials, and field accounts.
 | PUB-0083 | [From Hand Drafting to AutoCAD and AI](background/PUB-0083-drafting-from-handwork-to-ai.md) |
 | Background | [Daniel Powell](background/career.md) |
 | Background | [Event Operations Lead](background/event-operations-lead.md) |
+| Background | [How I Got Into Counter-Drone Research](background/how-i-got-into-counter-drone-research.md) |
 | Background | [Education, Licenses, and Professional Training](background/education-and-credentials.md) |
 | Background | [Moving a Skunk Away From a Crowded Shoreline Park](background/moving-a-skunk-away-from-a-crowded-shoreline-park.md) |
 | Background | [From a Personal Bed Bug Problem to Running a Commercial Service Business](background/bed-bug-service-business.md) |

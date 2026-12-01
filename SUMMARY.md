@@ -626,6 +626,10 @@ Daniel Powell traces his technical toolkit from current AI-assisted automation a
 
 Daniel Powell built a bed bug service business after resolving an infestation at home. He managed one primary commercial account for approximately two years alongside construction and wildlife work. The account covers research, premium positioning, empathetic client support, related room-remodeling contracts, contained removal through occupied spaces, and a deeper understanding of concealed building connections.
 
+### background:how-i-got-into-counter-drone-research — [How I Got Into Counter-Drone Research](background/how-i-got-into-counter-drone-research.md)
+
+Daniel Powell traces how the asymmetry of small-drone incidents drew him into counter-drone research. He profiled companies, documented incidents and legal sources, earned DroneSec’s Drone Security Operations Certificate, and built the public C-UAS Systems catalog. He considered the cost, authority, and bystander risks of potential responses for local agencies. His own concept remained unbuilt and untested.
+
 ## AI Experiments
 
 Experiments in AI roles, automation, and evaluation, with their methods, outputs, and development status.

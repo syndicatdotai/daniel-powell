@@ -77,3 +77,5 @@ This account describes the developed research catalog being prepared for public 
 C-UAS Systems is an application of research discipline to an evolving technical subject. Its central contribution is the organized connection between reported activity, technology documentation, legal sources, and the evidence supporting each account.
 
 [Visit C-UAS Systems](https://www.c-uas.systems/)
+
+[Companion article: How I Got Into Counter-Drone Research](../background/how-i-got-into-counter-drone-research.md)

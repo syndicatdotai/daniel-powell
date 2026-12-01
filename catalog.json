@@ -1855,8 +1855,8 @@
         "source-verification",
         "counter-uas"
       ],
-      "wordCount": 1109,
-      "contentSha256": "1d276649b2f5a373bfe85b0a9968dd38c642e6ccb5c64fafd2ce887877026605",
+      "wordCount": 1117,
+      "contentSha256": "8124d746121843898132c18fbdc81297b5c4a4e76770af56152ed7807b01d98c",
       "role": "Researcher and catalog developer"
     },
     {
@@ -2729,6 +2729,23 @@
       "displayOrder": 11,
       "wordCount": 1003,
       "contentSha256": "c3d7b0456de30136187960f361f78ccfbf10d2c3105614155ade039faddfd580"
+    },
+    {
+      "id": "background:how-i-got-into-counter-drone-research",
+      "title": "How I Got Into Counter-Drone Research",
+      "section": "background",
+      "path": "background/how-i-got-into-counter-drone-research.md",
+      "legacyPaths": [],
+      "summary": "Daniel Powell traces how the asymmetry of small-drone incidents drew him into counter-drone research. He profiled companies, documented incidents and legal sources, earned DroneSec’s Drone Security Operations Certificate, and built the public C-UAS Systems catalog. He considered the cost, authority, and bystander risks of potential responses for local agencies. His own concept remained unbuilt and untested.",
+      "tags": [
+        "counter-uas",
+        "research-catalog",
+        "drone-security",
+        "regulatory-research",
+        "cost-asymmetry"
+      ],
+      "wordCount": 1309,
+      "contentSha256": "80d2913d87b8ed15f8e2e036c4d94c5d86fcc61a3ceaa21a7064470b0454ce43"
     }
   ],
   "summaryVersion": 1
