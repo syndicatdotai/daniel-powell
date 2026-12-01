@@ -2816,6 +2816,23 @@
       ],
       "wordCount": 306,
       "contentSha256": "ff9220c60ec6c5cdcb4ae74c72acd57ad86694efe08cb8e71f1caeb1f7a9d671"
+    },
+    {
+      "id": "PUB-0153",
+      "title": "What Doesn’t Have to Wait Until I’m Back at a Desk",
+      "section": "workflows",
+      "path": "workflows/PUB-0153-what-doesnt-have-to-wait-until-im-back-at-a-desk.md",
+      "legacyPaths": [],
+      "summary": "Daniel Powell describes two shifts in how he handles office work in his construction business: using Codex during jobsite breaks, then using live voice AI during familiar physical work. He used the second workflow to revise and publish several articles while in the field, retaining editorial decisions and publication approval.",
+      "tags": [
+        "live-voice-ai",
+        "codex",
+        "construction-business",
+        "workflow-design",
+        "delegation"
+      ],
+      "wordCount": 1181,
+      "contentSha256": "cb4c1c142fe462a87ce3ee803c2e3fdf101ea87309f22f24981689a25df93a88"
     }
   ],
   "summaryVersion": 1

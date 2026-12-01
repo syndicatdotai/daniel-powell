@@ -298,6 +298,10 @@ Daniel Powell uses conversational AI to explore business ideas, improvements to 
 
 Daniel Powell combines AI-assisted property research, a 50-state public imagery inventory, and QGIS to examine land in a town where he is considering a purchase. Markdown records connect maps, ownership, development history, court material, and unresolved questions. The workflow also explores how source-backed geographic and documentary research can support open-source intelligence investigations.
 
+### PUB-0153 — [What Doesn’t Have to Wait Until I’m Back at a Desk](workflows/PUB-0153-what-doesnt-have-to-wait-until-im-back-at-a-desk.md)
+
+Daniel Powell describes two shifts in how he handles office work in his construction business: using Codex during jobsite breaks, then using live voice AI during familiar physical work. He used the second workflow to revise and publish several articles while in the field, retaining editorial decisions and publication approval.
+
 ## Business Automation
 
 Practical accounts of using AI, software, and structured workflows to support business operations, including historical experiments and purpose-built tools.
