@@ -526,6 +526,10 @@ Daniel Powell describes extending his on-site project-management role at Infinit
 
 In 2017, Daniel Powell designed and built a decorative soffit around low ductwork beneath a structural beam during a basement-finishing project. He proposed a matching kitchenette island below it to direct circulation away from the obstruction and connect the enclosure with seating and lighting. The work combined practical layout decisions with detailed framing and drywall finishes.
 
+### PUB-0151 — [The Call That Lets a Contractor Say Yes](construction/PUB-0151-the-call-that-lets-a-contractor-say-yes.md)
+
+A contractor brought Daniel Powell in for a special project: installing client-selected acoustic panels beneath the vaulted ceiling of a church converted into a gym. Powell took responsibility for planning the installation, reviewing manufacturer materials and site conditions, staging lift access, protecting the finished floor, and coordinating after-hours work with the client.
+
 ## Research
 
 Research projects and technical investigations.

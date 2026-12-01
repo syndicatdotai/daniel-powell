@@ -2781,6 +2781,24 @@
       ],
       "wordCount": 197,
       "contentSha256": "dfb3fd7af2d0a2e3c584ce873337d5a9ae48e79190ee51953a8edf5dff5c3664"
+    },
+    {
+      "id": "PUB-0151",
+      "title": "The Call That Lets a Contractor Say Yes",
+      "section": "construction",
+      "path": "construction/PUB-0151-the-call-that-lets-a-contractor-say-yes.md",
+      "legacyPaths": [],
+      "summary": "A contractor brought Daniel Powell in for a special project: installing client-selected acoustic panels beneath the vaulted ceiling of a church converted into a gym. Powell took responsibility for planning the installation, reviewing manufacturer materials and site conditions, staging lift access, protecting the finished floor, and coordinating after-hours work with the client.",
+      "tags": [
+        "special-projects",
+        "specialty-contracting",
+        "acoustic-panel-installation",
+        "client-coordination",
+        "installation-planning",
+        "commercial-construction"
+      ],
+      "wordCount": 209,
+      "contentSha256": "a063475daef1f5b9c4d054ab035a9613a3e707eec3fde13456505814ebadc943"
     }
   ],
   "summaryVersion": 1

@@ -163,6 +163,7 @@ Construction assignments, drafting, coordination, and project delivery.
 | PUB-0131 | [Coordinating Multiple Trades Under a Compressed Schedule at Seabury](construction/PUB-0131-seabury-compressed-schedule-trade-coordination.md) |
 | PUB-0132 | [Cross-Functional Project Delivery at Infinity Group](construction/PUB-0132-infinity-group-cross-functional-project-delivery.md) |
 | PUB-0144 | [Turning Low Basement Ductwork Into a Decorative Kitchenette Feature](construction/PUB-0144-decorative-basement-soffit.md) |
+| PUB-0151 | [The Call That Lets a Contractor Say Yes](construction/PUB-0151-the-call-that-lets-a-contractor-say-yes.md) |
 
 ## Research
 
