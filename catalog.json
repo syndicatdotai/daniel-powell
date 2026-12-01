@@ -2746,6 +2746,24 @@
       ],
       "wordCount": 1309,
       "contentSha256": "80d2913d87b8ed15f8e2e036c4d94c5d86fcc61a3ceaa21a7064470b0454ce43"
+    },
+    {
+      "id": "PUB-0149",
+      "title": "Where I Look for Asymmetry",
+      "section": "background",
+      "path": "background/PUB-0149-where-i-look-for-asymmetry.md",
+      "legacyPaths": [],
+      "summary": "Daniel Powell uses wildlife control and counter-drone research to explain asymmetric downside, then turns to railing shop drawings, Obsidian field notes, and AI delegation for examples of asymmetric upside. He distinguishes reusable work that saves time each time it recurs from automations that never earn back the time they take to develop and maintain.",
+      "tags": [
+        "asymmetry",
+        "construction-workflow",
+        "drafting-automation",
+        "ai-delegation",
+        "risk-assessment",
+        "counter-uas"
+      ],
+      "wordCount": 805,
+      "contentSha256": "6757a3961eb0fb9e776ecab15716882dbeb85411d8dbd07b3f7f56bdc931236f"
     }
   ],
   "summaryVersion": 1

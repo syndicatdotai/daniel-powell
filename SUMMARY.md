@@ -630,6 +630,10 @@ Daniel Powell built a bed bug service business after resolving an infestation at
 
 Daniel Powell traces how the asymmetry of small-drone incidents drew him into counter-drone research. He profiled companies, documented incidents and legal sources, earned DroneSec’s Drone Security Operations Certificate, and built the public C-UAS Systems catalog. He considered the cost, authority, and bystander risks of potential responses for local agencies. His own concept remained unbuilt and untested.
 
+### PUB-0149 — [Where I Look for Asymmetry](background/PUB-0149-where-i-look-for-asymmetry.md)
+
+Daniel Powell uses wildlife control and counter-drone research to explain asymmetric downside, then turns to railing shop drawings, Obsidian field notes, and AI delegation for examples of asymmetric upside. He distinguishes reusable work that saves time each time it recurs from automations that never earn back the time they take to develop and maintain.
+
 ## AI Experiments
 
 Experiments in AI roles, automation, and evaluation, with their methods, outputs, and development status.

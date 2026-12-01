@@ -206,6 +206,7 @@ Personal history, career, education, credentials, and field accounts.
 | Background | [Daniel Powell](background/career.md) |
 | Background | [Event Operations Lead](background/event-operations-lead.md) |
 | Background | [How I Got Into Counter-Drone Research](background/how-i-got-into-counter-drone-research.md) |
+| PUB-0149 | [Where I Look for Asymmetry](background/PUB-0149-where-i-look-for-asymmetry.md) |
 | Background | [Education, Licenses, and Professional Training](background/education-and-credentials.md) |
 | Background | [Moving a Skunk Away From a Crowded Shoreline Park](background/moving-a-skunk-away-from-a-crowded-shoreline-park.md) |
 | Background | [From a Personal Bed Bug Problem to Running a Commercial Service Business](background/bed-bug-service-business.md) |
