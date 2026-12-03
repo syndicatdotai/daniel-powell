@@ -298,7 +298,7 @@ Daniel Powell uses conversational AI to explore business ideas, improvements to 
 
 Daniel Powell combines AI-assisted property research, a 50-state public imagery inventory, and QGIS to examine land in a town where he is considering a purchase. Markdown records connect maps, ownership, development history, court material, and unresolved questions. The workflow also explores how source-backed geographic and documentary research can support open-source intelligence investigations.
 
-### PUB-0153 — [What Doesn’t Have to Wait Until I’m Back at a Desk](workflows/PUB-0153-what-doesnt-have-to-wait-until-im-back-at-a-desk.md)
+### PUB-0153 — [What Doesnâ€™t Have to Wait Until Iâ€™m Back at a Desk](workflows/PUB-0153-what-doesnt-have-to-wait-until-im-back-at-a-desk.md)
 
 Daniel Powell describes two shifts in how he handles office work in his construction business: using Codex during jobsite breaks, then using live voice AI during familiar physical work. He used the second workflow to revise and publish several articles while in the field, retaining editorial decisions and publication approval.
 
@@ -332,7 +332,7 @@ Daniel Powell uses prompts to initiate Obsidian record updates through Codex. Re
 
 ### PUB-0150 — [Mapping an Entire Category Across Connecticut](automations/PUB-0150-mapping-an-entire-category-across-connecticut.md)
 
-Daniel Powell designed an AI-assisted research workflow to map an organization category across Connecticut’s 169 municipalities. He assigned research in parallel, set evidence standards, and reviewed findings as the work progressed. The working register contains more than 2,600 institutions and gives him a basis for choosing where to direct the next round of research.
+Daniel Powell designed an AI-assisted research workflow to map an organization category across Connecticutâ€™s 169 municipalities. He assigned research in parallel, set evidence standards, and reviewed findings as the work progressed. The working register contains more than 2,600 institutions and gives him a basis for choosing where to direct the next round of research.
 
 ## Applications
 
@@ -358,13 +358,13 @@ Daniel Powell explains how field measurements and dictated instructions become a
 
 A fictional practice exercise follows a stair-and-landing layout through an initial drawing, a landing-length revision, and a pitched-landing variation. It explains comparing generated geometry, saving editable project revisions, and reviewing CAD and component outputs. It is a written exercise; no downloadable sample or tested demonstration file is advertised.
 
-### PUB-0124 — [Job Brain: Finding a Simpler Way to Organize My Business](applications/job-brain/overview.md)
-
-Daniel Powell developed Job Brain to organize construction-business notes, jobs, entities, and commitments through a mobile interface and AI-backed retrieval. He shifted his focus to a lighter business workflow built around Markdown, Obsidian, Codex, reusable skills, and scripts, carrying forward the emphasis on preserving sources, retaining context, and making answers traceable.
-
 ### PUB-0108 — [Building a Residential Client Intake Tool Around the Design Conversation](applications/client-intake/overview.md)
 
 Daniel Powell developed Client Intake to organize a residential design program through optional, scope-specific questions, immediate local saving, unanswered-item review, and PDF, Markdown, text, and JSON exports. The downloadable application shares its questionnaire with a command-line workflow for AI-assisted interviews and reporting. Users can modify the code, questions, and branding for their own work.
+
+### PUB-0124 — [Job Brain: Finding a Simpler Way to Organize My Business](applications/job-brain/overview.md)
+
+Daniel Powell developed Job Brain to organize construction-business notes, jobs, entities, and commitments through a mobile interface and AI-backed retrieval. He shifted his focus to a lighter business workflow built around Markdown, Obsidian, Codex, reusable skills, and scripts, carrying forward the emphasis on preserving sources, retaining context, and making answers traceable.
 
 ### PUB-0122 — [Mech Division: An Early Experiment in Automated Game Development](applications/mech-division/overview.md)
 
@@ -504,7 +504,7 @@ Daniel Powell contributes volunteer technical advice to Ventfort Hall's Building
 
 ### PUB-0126 — [Stepping Into Greater Responsibility on the Watermark Projects](construction/PUB-0126-watermark-framing-layout-and-leadership.md)
 
-On the Watermark projects in Connecticut, Daniel Powell worked on a framing and finishes subcontracting team. He stepped in as the company’s point of contact when unresolved discrepancies in the architectural set strained communication. The account also explains how he transferred a scaled grid to lay out changing-radius walls and installed decorative fiberglass features.
+On the Watermark projects in Connecticut, Daniel Powell worked on a framing and finishes subcontracting team. He stepped in as the companyâ€™s point of contact when unresolved discrepancies in the architectural set strained communication. The account also explains how he transferred a scaled grid to lay out changing-radius walls and installed decorative fiberglass features.
 
 ### PUB-0127 — [A Two-Hour Construction Application: Concrete Quantities and Visualization Built from a Phone](construction/PUB-0127-concrete-calculator-and-visualization.md)
 
@@ -512,7 +512,7 @@ Daniel Powell used ChatGPT on his phone to build a browser-based concrete calcul
 
 ### PUB-0129 — [Coordinating Crane Access and Construction of a Multistory Fire-Rated Shaft for Verizon Infrastructure](construction/PUB-0129-verizon-shaft-wall-crane-coordination.md)
 
-Daniel Powell coordinated crane access and material loading for a multistory fire-rated shaft enclosure around Verizon infrastructure. The assignment connected a site visit, scheduling with the crane’s primary user, and upper-floor material delivery with framing, drywall installation, and taping. The enclosure spanned two floors around components continuing through the roof, with installation completed the following day.
+Daniel Powell coordinated crane access and material loading for a multistory fire-rated shaft enclosure around Verizon infrastructure. The assignment connected a site visit, scheduling with the craneâ€™s primary user, and upper-floor material delivery with framing, drywall installation, and taping. The enclosure spanned two floors around components continuing through the roof, with installation completed the following day.
 
 ### PUB-0130 — [Regional Travel and Specialty Construction Support for Telecommunications Projects](construction/PUB-0130-regional-travel-specialty-construction.md)
 
@@ -600,7 +600,7 @@ Daniel Powell connects his early training in hand drafting and AutoCAD with his 
 
 ### background:career — [Daniel Powell](background/career.md)
 
-Daniel Powell’s career inventory connects construction, drafting, project management, software development, automation, research, and creative work. It details personally performed trade work, coordination responsibilities, applications, field documentation, business operations, volunteer event leadership, and training. Linked project accounts provide deeper context for the techniques, industries, deliverables, and capabilities described across his professional history.
+Daniel Powellâ€™s career inventory connects construction, drafting, project management, software development, automation, research, and creative work. It details personally performed trade work, coordination responsibilities, applications, field documentation, business operations, volunteer event leadership, and training. Linked project accounts provide deeper context for the techniques, industries, deliverables, and capabilities described across his professional history.
 
 ### background:event-operations-lead — [Event Operations Lead](background/event-operations-lead.md)
 
@@ -608,7 +608,7 @@ Daniel Powell stepped in to organize food service and event logistics for a Midd
 
 ### background:education-and-credentials — [Education, Licenses, and Professional Training](background/education-and-credentials.md)
 
-Daniel Powell’s education and training span architectural drafting, AutoCAD, construction safety, notarial services, licensed wildlife control, and drone security. The article connects these qualifications with field operations, documentation, public-facing services, and technical research. It includes historical context and links to relevant credential and project information.
+Daniel Powellâ€™s education and training span architectural drafting, AutoCAD, construction safety, notarial services, licensed wildlife control, and drone security. The article connects these qualifications with field operations, documentation, public-facing services, and technical research. It includes historical context and links to relevant credential and project information.
 
 ### background:moving-a-skunk-away-from-a-crowded-shoreline-park — [Moving a Skunk Away From a Crowded Shoreline Park](background/moving-a-skunk-away-from-a-crowded-shoreline-park.md)
 
@@ -616,7 +616,7 @@ Daniel Powell used his wildlife-control experience to guide a skunk away from vi
 
 ### background:music — [Musical Background and Production](background/music.md)
 
-Daniel Powell’s musical background spans several instruments, approximately 150 songs written between 2005 and 2010, and a progression from physical multitrack recording toward Cubase and Native Instruments software production. His tools included Cubase 5 and 7 over time. He also performed pro bono production work around 2016–2018 and continues to play twice a week.
+Daniel Powellâ€™s musical background spans several instruments, approximately 150 songs written between 2005 and 2010, and a progression from physical multitrack recording toward Cubase and Native Instruments software production. His tools included Cubase 5 and 7 over time. He also performed pro bono production work around 2016â€“2018 and continues to play twice a week.
 
 ### background:responding-to-a-dangerous-wildlife-incident — [Responding to a Rabid Coyote on a Connecticut Farm](background/responding-to-a-dangerous-wildlife-incident.md)
 
@@ -640,7 +640,7 @@ Daniel Powell built a bed bug service business after resolving an infestation at
 
 ### background:how-i-got-into-counter-drone-research — [How I Got Into Counter-Drone Research](background/how-i-got-into-counter-drone-research.md)
 
-Daniel Powell traces how the asymmetry of small-drone incidents drew him into counter-drone research. He profiled companies, documented incidents and legal sources, earned DroneSec’s Drone Security Operations Certificate, and built the public C-UAS Systems catalog. He considered the cost, authority, and bystander risks of potential responses for local agencies. His own concept remained unbuilt and untested.
+Daniel Powell traces how the asymmetry of small-drone incidents drew him into counter-drone research. He profiled companies, documented incidents and legal sources, earned DroneSecâ€™s Drone Security Operations Certificate, and built the public C-UAS Systems catalog. He considered the cost, authority, and bystander risks of potential responses for local agencies. His own concept remained unbuilt and untested.
 
 ### PUB-0149 — [Where I Look for Asymmetry](background/PUB-0149-where-i-look-for-asymmetry.md)
 
@@ -660,7 +660,7 @@ Daniel Powell built an unpublished counter-drone scenario experiment using the O
 
 ### PUB-0137 — [An Ongoing Experiment in AI-Generated Construction Satire](ai-experiments/PUB-0137-ai-generated-construction-satire.md)
 
-Daniel Powell is developing an OpenAI API experiment in short construction-industry satire. The application combines descriptive inputs, scenarios, tone settings, and output limits. He estimates roughly 10–20% of results are usable and funny, while other outputs offer premises needing development. The ongoing work examines the difficulty of translating industry knowledge and abstraction into effective humor.
+Daniel Powell is developing an OpenAI API experiment in short construction-industry satire. The application combines descriptive inputs, scenarios, tone settings, and output limits. He estimates roughly 10â€“20% of results are usable and funny, while other outputs offer premises needing development. The ongoing work examines the difficulty of translating industry knowledge and abstraction into effective humor.
 
 ### PUB-0138 — [An Early AI Experiment in Generating Creative Excuses](ai-experiments/PUB-0138-local-ai-creative-excuse-generator.md)
 
