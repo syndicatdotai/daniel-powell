@@ -1416,7 +1416,7 @@
       "wordCount": 382,
       "contentSha256": "cfb218fe379fd7ed328ac9a814e8f6d7880c3059900756d748061b9ea3468ad1",
       "role": "On-site project coordination and safety oversight",
-      "period": "Approximately 2019â€“2020"
+      "period": "Approximately 2019–2020"
     },
     {
       "id": "PUB-0089",
@@ -1924,7 +1924,7 @@
       "legacyPaths": [
         "CAREER.md"
       ],
-      "summary": "Daniel Powellâ€™s career inventory connects construction, drafting, project management, software development, automation, research, and creative work. It details personally performed trade work, coordination responsibilities, applications, field documentation, business operations, volunteer event leadership, and training. Linked project accounts provide deeper context for the techniques, industries, deliverables, and capabilities described across his professional history.",
+      "summary": "Daniel Powell’s career inventory connects construction, drafting, project management, software development, automation, research, and creative work. It details personally performed trade work, coordination responsibilities, applications, field documentation, business operations, volunteer event leadership, and training. Linked project accounts provide deeper context for the techniques, industries, deliverables, and capabilities described across his professional history.",
       "tags": [
         "drafting",
         "research",
@@ -1962,7 +1962,7 @@
       "legacyPaths": [
         "EDUCATION-AND-CREDENTIALS.md"
       ],
-      "summary": "Daniel Powellâ€™s education and training span architectural drafting, AutoCAD, construction safety, notarial services, licensed wildlife control, and drone security. The article connects these qualifications with field operations, documentation, public-facing services, and technical research. It includes historical context and links to relevant credential and project information.",
+      "summary": "Daniel Powell’s education and training span architectural drafting, AutoCAD, construction safety, notarial services, licensed wildlife control, and drone security. The article connects these qualifications with field operations, documentation, public-facing services, and technical research. It includes historical context and links to relevant credential and project information.",
       "tags": [
         "autocad",
         "drafting",
@@ -1997,7 +1997,7 @@
       "section": "background",
       "path": "background/music.md",
       "legacyPaths": [],
-      "summary": "Daniel Powellâ€™s musical background spans several instruments, approximately 150 songs written between 2005 and 2010, and a progression from physical multitrack recording toward Cubase and Native Instruments software production. His tools included Cubase 5 and 7 over time. He also performed pro bono production work around 2016â€“2018 and continues to play twice a week.",
+      "summary": "Daniel Powell’s musical background spans several instruments, approximately 150 songs written between 2005 and 2010, and a progression from physical multitrack recording toward Cubase and Native Instruments software production. His tools included Cubase 5 and 7 over time. He also performed pro bono production work around 2016–2018 and continues to play twice a week.",
       "tags": [
         "music-production",
         "career-background",
@@ -2124,7 +2124,7 @@
         "market-analysis",
         "nft-trading"
       ],
-      "period": "2016â€“November 2026",
+      "period": "2016–November 2026",
       "wordCount": 2519,
       "contentSha256": "f5667ce0781b7ccffdfd435430aa27c20caf4d04820ab71607e428a89010d299"
     },
@@ -2277,7 +2277,7 @@
       "section": "construction",
       "path": "construction/PUB-0126-watermark-framing-layout-and-leadership.md",
       "legacyPaths": [],
-      "summary": "On the Watermark projects in Connecticut, Daniel Powell worked on a framing and finishes subcontracting team. He stepped in as the companyâ€™s point of contact when unresolved discrepancies in the architectural set strained communication. The account also explains how he transferred a scaled grid to lay out changing-radius walls and installed decorative fiberglass features.",
+      "summary": "On the Watermark projects in Connecticut, Daniel Powell worked on a framing and finishes subcontracting team. He stepped in as the company’s point of contact when unresolved discrepancies in the architectural set strained communication. The account also explains how he transferred a scaled grid to lay out changing-radius walls and installed decorative fiberglass features.",
       "tags": [
         "steel-stud-framing",
         "progressive-radius-layout",
@@ -2331,7 +2331,7 @@
       "section": "construction",
       "path": "construction/PUB-0129-verizon-shaft-wall-crane-coordination.md",
       "legacyPaths": [],
-      "summary": "Daniel Powell coordinated crane access and material loading for a multistory fire-rated shaft enclosure around Verizon infrastructure. The assignment connected a site visit, scheduling with the craneâ€™s primary user, and upper-floor material delivery with framing, drywall installation, and taping. The enclosure spanned two floors around components continuing through the roof, with installation completed the following day.",
+      "summary": "Daniel Powell coordinated crane access and material loading for a multistory fire-rated shaft enclosure around Verizon infrastructure. The assignment connected a site visit, scheduling with the crane’s primary user, and upper-floor material delivery with framing, drywall installation, and taping. The enclosure spanned two floors around components continuing through the roof, with installation completed the following day.",
       "tags": [
         "shaft-wall-construction",
         "fire-rated-enclosures",
@@ -2481,7 +2481,7 @@
       "section": "ai-experiments",
       "path": "ai-experiments/PUB-0137-ai-generated-construction-satire.md",
       "legacyPaths": [],
-      "summary": "Daniel Powell is developing an OpenAI API experiment in short construction-industry satire. The application combines descriptive inputs, scenarios, tone settings, and output limits. He estimates roughly 10â€“20% of results are usable and funny, while other outputs offer premises needing development. The ongoing work examines the difficulty of translating industry knowledge and abstraction into effective humor.",
+      "summary": "Daniel Powell is developing an OpenAI API experiment in short construction-industry satire. The application combines descriptive inputs, scenarios, tone settings, and output limits. He estimates roughly 10–20% of results are usable and funny, while other outputs offer premises needing development. The ongoing work examines the difficulty of translating industry knowledge and abstraction into effective humor.",
       "tags": [
         "ai-experiments",
         "construction-satire",
@@ -2740,7 +2740,7 @@
       "section": "background",
       "path": "background/how-i-got-into-counter-drone-research.md",
       "legacyPaths": [],
-      "summary": "Daniel Powell traces how the asymmetry of small-drone incidents drew him into counter-drone research. He profiled companies, documented incidents and legal sources, earned DroneSecâ€™s Drone Security Operations Certificate, and built the public C-UAS Systems catalog. He considered the cost, authority, and bystander risks of potential responses for local agencies. His own concept remained unbuilt and untested.",
+      "summary": "Daniel Powell traces how the asymmetry of small-drone incidents drew him into counter-drone research. He profiled companies, documented incidents and legal sources, earned DroneSec’s Drone Security Operations Certificate, and built the public C-UAS Systems catalog. He considered the cost, authority, and bystander risks of potential responses for local agencies. His own concept remained unbuilt and untested.",
       "tags": [
         "counter-uas",
         "research-catalog",
@@ -2775,7 +2775,7 @@
       "section": "automations",
       "path": "automations/PUB-0150-mapping-an-entire-category-across-connecticut.md",
       "legacyPaths": [],
-      "summary": "Daniel Powell designed an AI-assisted research workflow to map an organization category across Connecticutâ€™s 169 municipalities. He assigned research in parallel, set evidence standards, and reviewed findings as the work progressed. The working register contains more than 2,600 institutions and gives him a basis for choosing where to direct the next round of research.",
+      "summary": "Daniel Powell designed an AI-assisted research workflow to map an organization category across Connecticut’s 169 municipalities. He assigned research in parallel, set evidence standards, and reviewed findings as the work progressed. The working register contains more than 2,600 institutions and gives him a basis for choosing where to direct the next round of research.",
       "tags": [
         "agent-delegation",
         "ai-assisted-research",
@@ -2823,7 +2823,7 @@
     },
     {
       "id": "PUB-0153",
-      "title": "What Doesnâ€™t Have to Wait Until Iâ€™m Back at a Desk",
+      "title": "What Doesn’t Have to Wait Until I’m Back at a Desk",
       "section": "workflows",
       "path": "workflows/PUB-0153-what-doesnt-have-to-wait-until-im-back-at-a-desk.md",
       "legacyPaths": [],
