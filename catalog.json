@@ -1748,22 +1748,26 @@
     },
     {
       "id": "PUB-0108",
-      "title": "Building an Architectural Client Intake Application",
+      "title": "Building a Residential Client Intake Tool Around the Design Conversation",
       "section": "applications",
       "path": "applications/client-intake/overview.md",
       "legacyPaths": [
         "projects/PUB-0108-architectural-client-intake-application/README.md"
       ],
-      "summary": "I built an architectural client intake application to collect the information that shapes a design program: what the client wants to build, which spaces they need, how they intend to use them, and the conditions the project needs to work within. The application brings a detailed questionnaire, saved client records, written summaries, and concept visualization into the same workflow.",
+      "summary": "Daniel Powell developed Client Intake to organize a residential design program through optional, scope-specific questions, immediate local saving, unanswered-item review, and PDF, Markdown, text, and JSON exports. The downloadable application shares its questionnaire with a command-line workflow for AI-assisted interviews and reporting. Users can modify the code, questions, and branding for their own work.",
       "tags": [
-        "client-communication",
-        "application-development",
-        "software-design"
+        "residential-design",
+        "client-intake",
+        "design-programming",
+        "local-storage",
+        "pdf-export",
+        "command-line",
+        "ai-assisted-development"
       ],
-      "wordCount": 1229,
-      "contentSha256": "121e1b36940260575c894230b5141913e277f928ab78e1f1c283034d0202143c",
+      "wordCount": 1837,
+      "contentSha256": "4c76790c42de5822f02fe02abc99c17db6623720ab1698b39334619959dceb7f",
       "role": "Application developer",
-      "displayOrder": 9
+      "displayOrder": 5
     },
     {
       "id": "PUB-0109",

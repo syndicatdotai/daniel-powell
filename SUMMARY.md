@@ -362,6 +362,10 @@ A fictional practice exercise follows a stair-and-landing layout through an init
 
 Daniel Powell developed Job Brain to organize construction-business notes, jobs, entities, and commitments through a mobile interface and AI-backed retrieval. He shifted his focus to a lighter business workflow built around Markdown, Obsidian, Codex, reusable skills, and scripts, carrying forward the emphasis on preserving sources, retaining context, and making answers traceable.
 
+### PUB-0108 — [Building a Residential Client Intake Tool Around the Design Conversation](applications/client-intake/overview.md)
+
+Daniel Powell developed Client Intake to organize a residential design program through optional, scope-specific questions, immediate local saving, unanswered-item review, and PDF, Markdown, text, and JSON exports. The downloadable application shares its questionnaire with a command-line workflow for AI-assisted interviews and reporting. Users can modify the code, questions, and branding for their own work.
+
 ### PUB-0122 — [Mech Division: An Early Experiment in Automated Game Development](applications/mech-division/overview.md)
 
 Daniel Powell developed Mech Division as an early experiment in scheduled AI game development. A recurring instruction loop selected tasks, implemented features, ran checks, and recorded the next step. The result included five campaign missions, progression, abilities, enemies, and editing tools. He considers the experiment partially successful: playable output, but insufficient overall quality and direction for a finished game.
@@ -373,10 +377,6 @@ Daniel Powell is developing Exfiltrate, a browser-based drone salvage game with 
 ### PUB-0109 — [Building Blackout: A Cooperative Game with Two Different Views](applications/blackout/overview.md)
 
 I developed Blackout as a browser game built around asymmetric cooperation. Two people played on separate devices with different views of the same level. The player moving through the maze had limited visibility, while the guide had a map view and gave verbal directions. The project grew from that interaction into a larger development effort involving movement, hazards, enemies, level creation, visual effects, and multiplayer session handling.
-
-### PUB-0108 — [Building an Architectural Client Intake Application](applications/client-intake/overview.md)
-
-I built an architectural client intake application to collect the information that shapes a design program: what the client wants to build, which spaces they need, how they intend to use them, and the conditions the project needs to work within. The application brings a detailed questionnaire, saved client records, written summaries, and concept visualization into the same workflow.
 
 ### PUB-0146 — [Hand-Coding a Windows Music Player for My Own Music in 2007](applications/album-software/overview.md)
 
